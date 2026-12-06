@@ -1,0 +1,6 @@
+Model,CV R2 (mean),CV R2 (std),CV MSE (mean),CV MSE (std),Best hyperparameters
+Baseline (always predict the mean GPA),-0.0009,0.0006,0.1537,0.0082,None (no tuning)
+"ElasticNet, all 14 features (best)",0.5519,0.0121,0.0687,0.002,"{'alpha': 0.001, 'l1_ratio': 1.0}"
+"Random Forest, all 14 features (best)",0.5575,0.0103,0.0679,0.0024,"{'max_depth': 5, 'min_samples_leaf': 40, 'n_estimators': 100}"
+"ElasticNet, 3 features (best)",0.5407,0.0109,0.0705,0.0025,"{'alpha': 0.001, 'l1_ratio': 0.3}"
+"Random Forest, 3 features (best)",0.5309,0.0127,0.0719,0.002,"{'max_depth': 5, 'min_samples_leaf': 20, 'n_estimators': 100}"

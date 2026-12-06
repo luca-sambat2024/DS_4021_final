@@ -1,0 +1,3 @@
+,R2,MSE,RMSE,MAE
+"ElasticNet, 3 features (selected)",0.5363,0.0723,0.2689,0.2188
+Baseline (training mean GPA),-0.0008,0.1561,0.3951,0.3181
