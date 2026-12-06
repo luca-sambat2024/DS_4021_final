@@ -29,7 +29,7 @@ The notebooks were run in different environments, so the Python and package vers
 | `student1_ronnyh_elasticnet_randomforest.ipynb` | JupyterLab on UVA HPC | Linux | 3.12.3 | pandas 3.0.1, numpy 2.4.3, scikit-learn 1.8.0 |
 | `final_reporting_set_evaluation.ipynb` | Google Colab | Linux | 3.13.18 | pandas 2.2.3, numpy 2.4.6, scikit-learn 1.6.1, matplotlib 3.10.0 |
 | `neural_networks.ipynb` | Local Python virtual environment | Windows | 3.13.14 | torch 2.15.0, pandas 3.1.2, numpy 2.5.5, scikit-learn 1.9.1, matplotlib 3.11.2, seaborn 0.13.2 |
-| `descriptive_analysis.ipynb` | VS Code (local) | Windows | 3.13.14 | Same environment as `neural_networks.ipynb` |
+| `descriptive_analysis.ipynb` | Google Colab | Linux | 3.13.18 | pandas 2.2.3, numpy 2.4.6, matplotlib 3.10.0, seaborn 0.13.2 |
 
 The file `requirements.txt` lists the packages of the Windows environment. To recreate it, run `pip install -r requirements.txt`.
 
